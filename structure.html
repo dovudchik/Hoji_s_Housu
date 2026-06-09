@@ -1,0 +1,785 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>44.9m² Minimalist Ta'mirlash</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F4EF;
+  --ink:#1C1B18;
+  --muted:#8A8680;
+  --accent:#4A6741;
+  --accent2:#C4956A;
+  --line:rgba(28,27,24,0.12);
+  --white:#FFFFFF;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;}
+
+.hero{
+  min-height:100vh;display:grid;place-items:center;
+  background:var(--ink);position:relative;overflow:hidden;
+}
+.hero-grain{
+  position:absolute;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  opacity:.4;
+}
+.hero-content{text-align:center;position:relative;z-index:1;padding:40px 20px;}
+.hero-eyebrow{
+  font-size:11px;letter-spacing:5px;color:var(--accent2);text-transform:uppercase;
+  margin-bottom:28px;opacity:0;animation:up .7s .1s forwards;
+}
+.hero-title{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(3rem,8vw,7rem);
+  color:var(--bg);line-height:.95;margin-bottom:32px;
+  opacity:0;animation:up .7s .25s forwards;
+}
+.hero-title em{color:var(--accent2);font-style:italic;}
+.hero-meta{
+  display:flex;gap:48px;justify-content:center;flex-wrap:wrap;
+  opacity:0;animation:up .7s .4s forwards;
+}
+.hero-stat{text-align:center;}
+.hero-stat-n{font-family:'DM Serif Display',serif;font-size:2.2rem;color:var(--accent2);}
+.hero-stat-l{font-size:11px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin-top:4px;}
+@keyframes up{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+
+nav{
+  position:sticky;top:0;z-index:99;
+  background:rgba(247,244,239,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+  padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:56px;
+}
+.nav-brand{font-family:'DM Serif Display',serif;font-size:17px;}
+.nav-links{display:flex;gap:32px;list-style:none;}
+.nav-links a{
+  font-size:12px;letter-spacing:2px;text-transform:uppercase;
+  color:var(--muted);text-decoration:none;transition:color .2s;cursor:pointer;
+}
+.nav-links a:hover,.nav-links a.on{color:var(--ink);}
+
+.sec{max-width:1300px;margin:0 auto;padding:100px 40px;}
+.sec-label{font-size:10px;letter-spacing:5px;text-transform:uppercase;color:var(--accent);margin-bottom:10px;}
+.sec-title{font-family:'DM Serif Display',serif;font-size:clamp(2rem,4vw,3.4rem);line-height:1.05;margin-bottom:16px;}
+.sec-title em{color:var(--accent2);font-style:italic;}
+.sec-body{font-size:14px;line-height:1.8;color:var(--muted);max-width:540px;margin-bottom:56px;}
+.rule{width:40px;height:2px;background:var(--accent2);margin:20px 0 44px;}
+
+.fp-wrap{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:32px;position:relative;}
+.fp-caption{font-size:9px;letter-spacing:4px;text-transform:uppercase;color:var(--muted);margin-bottom:20px;}
+.fp-wrap svg{width:100%;height:auto;}
+
+.rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1px;background:var(--line);}
+.room{background:var(--white);overflow:hidden;transition:box-shadow .3s;}
+.room:hover{box-shadow:0 8px 32px rgba(0,0,0,.08);z-index:1;position:relative;}
+.room-art{width:100%;height:260px;}
+.room-art svg{width:100%;height:100%;}
+.room-body{padding:24px 28px 28px;}
+.room-name{font-family:'DM Serif Display',serif;font-size:1.3rem;margin-bottom:6px;}
+.room-dim{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:16px;}
+.
+[09.06.2026, 9:00] Hojiakbar: tags{display:flex;flex-wrap:wrap;gap:6px;}
+.tag{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border:1px solid var(--line);color:var(--muted);}
+
+.band{background:var(--ink);padding:100px 40px;}
+.band-inner{max-width:1300px;margin:0 auto;}
+.band .sec-title{color:var(--bg);}
+.band .sec-label{color:var(--accent2);}
+.band .sec-body{color:rgba(247,244,239,.5);}
+.band .rule{background:var(--accent2);}
+
+.budget-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;}
+@media(max-width:700px){.budget-grid{grid-template-columns:1fr;}}
+
+.btable{width:100%;border-collapse:collapse;}
+.btable tr{border-bottom:1px solid rgba(255,255,255,.06);}
+.btable td{padding:14px 0;font-size:13px;color:rgba(247,244,239,.7);}
+.btable td:first-child{color:rgba(247,244,239,.4);font-size:11px;letter-spacing:2px;text-transform:uppercase;width:55%;}
+.btable tr.total td{color:var(--accent2);}
+.btable tr.total td:first-child{color:var(--accent2);}
+
+.tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;}
+.tip{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);padding:28px;}
+.tip-icon{font-size:22px;margin-bottom:14px;}
+.tip-title{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);margin-bottom:8px;}
+.tip-body{font-size:13px;color:rgba(247,244,239,.55);line-height:1.7;}
+
+.palette{display:flex;height:64px;border-radius:3px;overflow:hidden;margin-bottom:40px;}
+.swatch{flex:1;display:flex;align-items:flex-end;padding:6px 8px;}
+.swatch span{font-size:8px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.6);}
+
+.mats{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;}
+.mat{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);overflow:hidden;}
+.mat-swatch{height:110px;width:100%;}
+.mat-info{padding:14px 16px;}
+.mat-name{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--bg);margin-bottom:3px;}
+.mat-where{font-size:11px;color:rgba(247,244,239,.4);}
+
+@media(max-width:768px){
+  nav{padding:0 20px;}.nav-links{gap:16px;}.sec{padding:64px 20px;}.hero-meta{gap:28px;}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Minimalist Ta'mirlash Konsepti · Toshkent</p>
+    <h1 class="hero-title">44.9 m²<br><em>Yangilandi</em></h1>
+    <div class="hero-meta">
+      <div class="hero-stat"><div class="hero-stat-n">5</div><div class="hero-stat-l">Xona</div></div>
+      <div class="hero-stat"><div class="hero-stat-n">2</div><div class="hero-stat-l">Kishi</div></div>
+      <div class="hero-stat"><div class="hero-stat-n">$0</div><div class="hero-stat-l">Isrof</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">Yovuz & Xotin</div>
+  <ul class="nav-links">
+    <li><a href="#plan">Reja</a></li>
+    <li><a href="#rooms">Xonalar</a></li>
+    <li><a href="#materials">Materiallar</a></li>
+    <li><a href="#budget">Byudjet</a></li>
+  </ul>
+</nav>
+
+<!-- FLOOR PLAN -->
+<div class="sec" id="plan">
+  <p class="sec-label">01 — Joylashuv</p>
+  <h2 class="sec-title">Sizning Haqiqiy<br><em>Bino Rejasi</em></h2>
+  <div class="rule"></div>
+  <p class="sec-body">Sizning tavsifingizga asosan: kirish → hammom (chap) + koridor (o'ng) → koridordan chap tomonda yotoqxona, oxirida zal → to'g'ri borsa kiyim xonasi, keyin oshxona/ovqatlanish joyi.</p>
+
+  <div class="fp-wrap">
+    <p class="fp-caption">Yuqoridan ko'rinish · 44.9 m² · Aniq masshtabda emas</p>
+    <svg viewBox="0 0 860 500" xmlns="http://www.w3.org/2000/svg" font-family="DM Sans, sans-serif">
+      <defs>
+        <pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse">
+          <path d="M20 0L0 0 0 20" fill="none" stroke="rgba(28,27,24,0.04)" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect width="860" height="500" fill="#F7F4EF"/>
+      <rect width="860" height="500" fill="url(#gr)"/>
+
+      <!-- Xonalar -->
+      <rect x="60" y="60" width="130" height="130" fill="rgba(100,160,200,0.
+[09.06.2026 9:00] Hojiakbar: 08)" stroke="#1C1B18" stroke-width="2"/>
+      <rect x="190" y="130" width="320" height="60" fill="rgba(200,190,170,0.12)" stroke="#1C1B18" stroke-width="2"/>
+      <rect x="190" y="60" width="130" height="70" fill="rgba(200,190,170,0.08)" stroke="#1C1B18" stroke-width="2"/>
+      <rect x="60" y="190" width="130" height="120" fill="rgba(74,103,65,0.1)" stroke="#1C1B18" stroke-width="2"/>
+      <rect x="60" y="310" width="250" height="170" fill="rgba(196,149,106,0.12)" stroke="#1C1B18" stroke-width="2"/>
+      <rect x="190" y="190" width="180" height="180" fill="rgba(74,103,65,0.08)" stroke="#1C1B18" stroke-width="2"/>
+      <rect x="370" y="60" width="430" height="370" fill="rgba(28,27,24,0.04)" stroke="#1C1B18" stroke-width="2"/>
+      <rect x="60" y="60" width="740" height="420" fill="none" stroke="#1C1B18" stroke-width="4"/>
+
+      <!-- Hammom jihozlari -->
+      <rect x="70" y="70" width="50" height="35" fill="none" stroke="#4A6741" stroke-width="1.2" rx="3"/>
+      <line x1="70" y1="70" x2="120" y2="105" stroke="#4A6741" stroke-width="0.6" opacity="0.5"/>
+      <line x1="120" y1="70" x2="70" y2="105" stroke="#4A6741" stroke-width="0.6" opacity="0.5"/>
+      <ellipse cx="100" cy="155" rx="20" ry="26" fill="none" stroke="#4A6741" stroke-width="1.2"/>
+      <ellipse cx="100" cy="160" rx="14" ry="18" fill="rgba(74,103,65,0.1)"/>
+      <rect x="136" y="140" width="44" height="30" fill="none" stroke="#4A6741" stroke-width="1.2" rx="14"/>
+
+      <!-- Kiyim xonasi -->
+      <rect x="70" y="200" width="110" height="100" fill="rgba(74,103,65,0.06)" stroke="#4A6741" stroke-width="1" rx="2"/>
+      <line x1="70" y1="220" x2="180" y2="220" stroke="#4A6741" stroke-width="0.7" opacity="0.5"/>
+      <line x1="70" y1="240" x2="180" y2="240" stroke="#4A6741" stroke-width="0.7" opacity="0.5"/>
+      <line x1="70" y1="260" x2="180" y2="260" stroke="#4A6741" stroke-width="0.7" opacity="0.5"/>
+      <line x1="125" y1="200" x2="125" y2="310" stroke="#4A6741" stroke-width="0.7" opacity="0.5"/>
+      <circle cx="155" cy="225" r="18" fill="none" stroke="#C4956A" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="155" y="229" fill="#C4956A" font-size="8" text-anchor="middle" letter-spacing="0.5">QOZON</text>
+
+      <!-- Oshxona -->
+      <rect x="68" y="318" width="14" height="154" fill="#C4956A" opacity="0.3" rx="1"/>
+      <rect x="68" y="318" width="234" height="14" fill="#C4956A" opacity="0.3" rx="1"/>
+      <ellipse cx="140" cy="325" rx="20" ry="8" fill="none" stroke="#C4956A" stroke-width="1"/>
+      <circle cx="220" cy="325" r="7" fill="none" stroke="#C4956A" stroke-width="1"/>
+      <circle cx="238" cy="325" r="7" fill="none" stroke="#C4956A" stroke-width="1"/>
+      <rect x="100" y="390" width="170" height="80" fill="none" stroke="#1C1B18" stroke-width="1.5" rx="4"/>
+      <rect x="108" y="376" width="30" height="16" fill="rgba(28,27,24,0.1)" rx="2"/>
+      <rect x="148" y="376" width="30" height="16" fill="rgba(28,27,24,0.1)" rx="2"/>
+      <rect x="188" y="376" width="30" height="16" fill="rgba(28,27,24,0.1)" rx="2"/>
+      <rect x="108" y="470" width="30" height="16" fill="rgba(28,27,24,0.1)" rx="2"/>
+      <rect x="148" y="470" width="30" height="16" fill="rgba(28,27,24,0.1)" rx="2"/>
+      <rect x="188" y="470" width="30" height="16" fill="rgba(28,27,24,0.1)" rx="2"/>
+      <rect x="82" y="400" width="18" height="30" fill="rgba(28,27,24,0.1)" rx="2"/>
+      <rect x="270" y="400" width="18" height="30" fill="rgba(28,27,24,0.1)" rx="2"/>
+
+      <!-- Yotoqxona -->
+      <rect x="200" y="220" width="100" height="140" fill="rgba(74,103,65,0.1)" stroke="#4A6741" stroke-width="1.5" rx="3"/>
+      <rect x="200" y="220" width="100" height="24" fill="rgba(74,103,65,0.2)" rx="2"/>
+      <rect x="208" y="248" width="40" height="50" fill="rgba(247,244,239,0.8)" rx="3"/>
+      <rect x="252" y="248" width="40" height="50" fill="rgba(247,244,239,0.8)" rx="3"/>
+      <rect x="208" y="300" width="84" height="55" fill="rgba(196,149,106,0.2)" rx="2"/>
+      <rect x="336" y="230" width="24" height="24" fill="rgba(74,103,65,0.
+[09.06.2026 9:00] Hojiakbar: 15)" stroke="#4A6741" stroke-width="1" rx="2"/>
+      <rect x="200" y="190" width="100" height="10" fill="#4A6741" opacity="0.5" rx="1"/>
+      <text x="250" y="198" fill="#4A6741" font-size="7" text-anchor="middle" letter-spacing="0.5">FORTOCHKA</text>
+
+      <!-- Zal (Living Room) -->
+      <rect x="380" y="68" width="200" height="12" fill="#1C1B18" opacity="0.15" rx="1"/>
+      <rect x="400" y="72" width="160" height="6" fill="#1C1B18" opacity="0.3" rx="1"/>
+      <rect x="400" y="130" width="200" height="55" fill="rgba(28,27,24,0.1)" stroke="#1C1B18" stroke-width="1.5" rx="4"/>
+      <rect x="400" y="130" width="55" height="100" fill="rgba(28,27,24,0.1)" stroke="#1C1B18" stroke-width="1.5" rx="4"/>
+      <rect x="470" y="200" width="100" height="55" fill="none" stroke="#1C1B18" stroke-width="1.2" rx="3"/>
+      <rect x="650" y="130" width="70" height="70" fill="rgba(28,27,24,0.07)" stroke="#1C1B18" stroke-width="1.2" rx="4"/>
+      <rect x="390" y="120" width="340" height="160" fill="none" stroke="#C4956A" stroke-width="1" stroke-dasharray="5,4" rx="2"/>
+      <circle cx="768" cy="80" r="14" fill="rgba(74,103,65,0.25)" stroke="#4A6741" stroke-width="1"/>
+      <rect x="460" y="320" width="120" height="60" fill="rgba(28,27,24,0.07)" stroke="#1C1B18" stroke-width="1" rx="3"/>
+      <text x="520" y="355" fill="#8A8680" font-size="8" text-anchor="middle" letter-spacing="1">MEHMON O'RINDIQ</text>
+
+      <!-- Eshiklar -->
+      <rect x="190" y="55" width="40" height="8" fill="none" stroke="#1C1B18" stroke-width="2"/>
+      <path d="M190 63 A40 40 0 0 1 230 63" fill="none" stroke="#8A8680" stroke-width="1" stroke-dasharray="3,3"/>
+      <path d="M190 130 A30 30 0 0 0 190 100" fill="none" stroke="#8A8680" stroke-width="1" stroke-dasharray="3,3"/>
+      <path d="M190 190 A30 30 0 0 1 220 190" fill="none" stroke="#8A8680" stroke-width="1" stroke-dasharray="3,3"/>
+      <path d="M370 160 A30 30 0 0 1 370 130" fill="none" stroke="#8A8680" stroke-width="1" stroke-dasharray="3,3"/>
+      <path d="M60 190 A30 30 0 0 0 90 190" fill="none" stroke="#8A8680" stroke-width="1" stroke-dasharray="3,3"/>
+      <path d="M60 310 A30 30 0 0 1 90 310" fill="none" stroke="#8A8680" stroke-width="1" stroke-dasharray="3,3"/>
+
+      <!-- Derazalar -->
+      <rect x="308" y="315" width="6" height="160" fill="#4A6741" opacity="0.6"/>
+      <rect x="440" y="58" width="80" height="5" fill="#4A6741" opacity="0.6"/>
+      <rect x="600" y="58" width="100" height="5" fill="#4A6741" opacity="0.6"/>
+      <rect x="797" y="100" width="5" height="120" fill="#4A6741" opacity="0.6"/>
+      <rect x="797" y="280" width="5" height="100" fill="#4A6741" opacity="0.6"/>
+
+      <!-- Yozuvlar -->
+      <text x="100" y="112" fill="#4A6741" font-size="11" text-anchor="middle" letter-spacing="1.5" font-weight="500">HAMMOM</text>
+      <text x="100" y="124" fill="#8A8680" font-size="8" text-anchor="middle">~4 m²</text>
+      <text x="255" y="95" fill="#8A8680" font-size="11" text-anchor="middle" letter-spacing="1.5">KIRISH</text>
+      <text x="350" y="164" fill="#8A8680" font-size="10" text-anchor="middle" letter-spacing="1.5">KORIDOR · 1.5–2m keng</text>
+      <text x="125" y="255" fill="#4A6741" font-size="11" text-anchor="middle" letter-spacing="1.5">KIYIM XONA</text>
+      <text x="125" y="267" fill="#8A8680" font-size="8" text-anchor="middle">~6 m²</text>
+      <text x="175" y="370" fill="#C4956A" font-size="12" text-anchor="middle" letter-spacing="1.5">OSHXONA</text>
+      <text x="175" y="384" fill="#8A8680" font-size="8" text-anchor="middle">+ OVQAT JOYI · ~12 m²</text>
+      <text x="280" y="295" fill="#4A6741" font-size="12" text-anchor="middle" letter-spacing="1.5">YOTOQXONA</text>
+      <text x="280" y="309" fill="#8A8680" font-size="8" text-anchor="middle">4 × 3 m · 12 m²</text>
+      <text x="585" y="270" fill="#1C1B18" font-size="14" text-anchor="middle" letter-spacing="2" font-weight="500">ZAL · YASHASH XONASI</text>
+      <text x="585" y="286" fill="#8A8680" font-size="9" text-anchor="middle">8 × 3 m · 24 m²</text>
+[09.06.2026 9:00] Hojiakbar: <text x="810" y="460" fill="#8A8680" font-size="9" letter-spacing="2">Sh↑</text>
+      <line x1="640" y1="478" x2="740" y2="478" stroke="#8A8680" stroke-width="1"/>
+      <line x1="640" y1="474" x2="640" y2="482" stroke="#8A8680" stroke-width="1"/>
+      <line x1="690" y1="474" x2="690" y2="482" stroke="#8A8680" stroke-width="1"/>
+      <line x1="740" y1="474" x2="740" y2="482" stroke="#8A8680" stroke-width="1"/>
+      <text x="660" y="492" fill="#8A8680" font-size="8" letter-spacing="1">0  2m  4m</text>
+      <rect x="60" y="472" width="10" height="10" fill="#4A6741" opacity="0.6"/>
+      <text x="76" y="481" fill="#8A8680" font-size="8" letter-spacing="1.5">DERAZA</text>
+      <line x1="130" y1="477" x2="155" y2="477" stroke="#8A8680" stroke-width="1" stroke-dasharray="3,2"/>
+      <text x="162" y="481" fill="#8A8680" font-size="8" letter-spacing="1.5">ESHIK YOYI</text>
+      <line x1="260" y1="477" x2="285" y2="477" stroke="#C4956A" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="292" y="481" fill="#8A8680" font-size="8" letter-spacing="1.5">GILAM</text>
+    </svg>
+  </div>
+</div>
+
+<!-- XONALAR -->
+<div id="rooms" style="background:var(--white);padding:100px 0 0;">
+  <div class="sec" style="padding-bottom:0;">
+    <p class="sec-label">02 — Ichki Ko'rinish</p>
+    <h2 class="sec-title">Har Bir Xona,<br><em>Sodda Dizayn</em></h2>
+    <div class="rule"></div>
+    <p class="sec-body">Byudjetli minimalizm — har bir qaror maqsadli. Ortiqcha narsa yo'q, faqat toza chiziqlar, yaxshi yorug'lik va to'g'ri joyda to'g'ri mebel.</p>
+  </div>
+
+  <div class="rooms">
+
+    <!-- OSHXONA -->
+    <div class="room">
+      <div class="room-art">
+        <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="260" fill="#F0EDE6"/>
+          <polygon points="0,0 400,0 320,180 80,180" fill="#E8E3D8"/>
+          <polygon points="80,180 320,180 400,260 0,260" fill="#C8BFA8"/>
+          <rect x="280" y="0" width="120" height="180" fill="rgba(180,220,255,0.35)" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+          <line x1="320" y1="0" x2="320" y2="180" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+          <line x1="360" y1="0" x2="360" y2="180" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+          <line x1="280" y1="90" x2="400" y2="90" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+          <ellipse cx="330" cy="55" rx="28" ry="38" fill="rgba(40,80,30,0.2)"/>
+          <ellipse cx="370" cy="65" rx="22" ry="30" fill="rgba(40,80,30,0.15)"/>
+          <rect x="0" y="0" width="270" height="55" fill="#FFFFFF" stroke="rgba(28,27,24,0.1)" stroke-width="1"/>
+          <line x1="90" y1="0" x2="90" y2="55" stroke="rgba(28,27,24,0.08)" stroke-width="1"/>
+          <line x1="180" y1="0" x2="180" y2="55" stroke="rgba(28,27,24,0.08)" stroke-width="1"/>
+          <line x1="120" y1="30" x2="150" y2="30" stroke="#C4956A" stroke-width="2"/>
+          <line x1="30" y1="30" x2="60" y2="30" stroke="#C4956A" stroke-width="2"/>
+          <line x1="210" y1="30" x2="240" y2="30" stroke="#C4956A" stroke-width="2"/>
+          <rect x="0" y="130" width="270" height="8" fill="#E0D8C8"/>
+          <rect x="0" y="138" width="270" height="42" fill="#FFFFFF" stroke="rgba(28,27,24,0.1)" stroke-width="1"/>
+          <line x1="90" y1="138" x2="90" y2="180" stroke="rgba(28,27,24,0.08)" stroke-width="1"/>
+          <line x1="180" y1="138" x2="180" y2="180" stroke="rgba(28,27,24,0.08)" stroke-width="1"/>
+          <line x1="120" y1="160" x2="150" y2="160" stroke="#C4956A" stroke-width="2"/>
+          <line x1="30" y1="160" x2="60" y2="160" stroke="#C4956A" stroke-width="2"/>
+          <line x1="210" y1="160" x2="240" y2="160" stroke="#C4956A" stroke-width="2"/>
+          <rect x="150" y="128" width="80" height="12" fill="#1C1B18" opacity="0.8"/>
+          <circle cx="175" cy="122" r="8" fill="rgba(28,27,24,0.7)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+          <circle cx="205" cy="122" r="8" fill="rgba(28,27,24,0.7)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+[09.06.2026 9:00] Hojiakbar: <rect x="40" y="130" width="70" height="8" fill="#D0C8B8"/>
+          <rect x="72" y="115" width="6" height="17" fill="#C4956A" rx="2"/>
+          <rect x="67" y="115" width="16" height="4" fill="#C4956A" rx="1"/>
+          <rect x="90" y="192" width="180" height="55" fill="#8B6914" rx="3" opacity="0.7"/>
+          <rect x="93" y="190" width="174" height="8" fill="#A07820" rx="2"/>
+          <rect x="100" y="180" width="32" height="13" fill="#E8E3D8" stroke="rgba(28,27,24,0.2)" stroke-width="1" rx="2"/>
+          <rect x="145" y="180" width="32" height="13" fill="#E8E3D8" stroke="rgba(28,27,24,0.2)" stroke-width="1" rx="2"/>
+          <rect x="190" y="180" width="32" height="13" fill="#E8E3D8" stroke="rgba(28,27,24,0.2)" stroke-width="1" rx="2"/>
+          <rect x="100" y="247" width="32" height="13" fill="#E8E3D8" stroke="rgba(28,27,24,0.2)" stroke-width="1" rx="2"/>
+          <rect x="145" y="247" width="32" height="13" fill="#E8E3D8" stroke="rgba(28,27,24,0.2)" stroke-width="1" rx="2"/>
+          <rect x="190" y="247" width="32" height="13" fill="#E8E3D8" stroke="rgba(28,27,24,0.2)" stroke-width="1" rx="2"/>
+          <line x1="180" y1="0" x2="180" y2="20" stroke="#C4956A" stroke-width="1"/>
+          <ellipse cx="180" cy="26" rx="18" ry="10" fill="#1C1B18" opacity="0.8"/>
+          <ellipse cx="180" cy="35" rx="35" ry="12" fill="rgba(255,230,150,0.08)"/>
+        </svg>
+      </div>
+      <div class="room-body">
+        <div class="room-name">Oshxona va Ovqatlanish Joyi</div>
+        <div class="room-dim">1-rasm — Shisha Veranda · ~12 m²</div>
+        <div class="tags">
+          <span class="tag">Oq shkaflар</span>
+          <span class="tag">Bronza tutqich</span>
+          <span class="tag">4 kishilik stol</span>
+          <span class="tag">Osilgan chiroq</span>
+          <span class="tag">2 burnerli gaz plita</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- KIYIM XONA -->
+    <div class="room">
+      <div class="room-art">
+        <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="260" fill="#F0EDE6"/>
+          <polygon points="0,0 400,0 320,180 80,180" fill="#EAE6DE"/>
+          <polygon points="80,180 320,180 400,260 0,260" fill="#B8AE98"/>
+          <rect x="88" y="8" width="74" height="170" fill="#FFFFFF" stroke="rgba(28,27,24,0.12)" stroke-width="1.5"/>
+          <rect x="163" y="8" width="74" height="170" fill="#F8F6F2" stroke="rgba(28,27,24,0.12)" stroke-width="1.5"/>
+          <rect x="238" y="8" width="74" height="170" fill="#FFFFFF" stroke="rgba(28,27,24,0.12)" stroke-width="1.5"/>
+          <rect x="94" y="20" width="62" height="70" fill="none" stroke="rgba(28,27,24,0.06)" stroke-width="1" rx="1"/>
+          <rect x="94" y="98" width="62" height="70" fill="none" stroke="rgba(28,27,24,0.06)" stroke-width="1" rx="1"/>
+          <rect x="169" y="20" width="62" height="70" fill="none" stroke="rgba(28,27,24,0.06)" stroke-width="1" rx="1"/>
+          <rect x="169" y="98" width="62" height="70" fill="none" stroke="rgba(28,27,24,0.06)" stroke-width="1" rx="1"/>
+          <rect x="244" y="20" width="62" height="70" fill="none" stroke="rgba(28,27,24,0.06)" stroke-width="1" rx="1"/>
+          <rect x="244" y="98" width="62" height="70" fill="none" stroke="rgba(28,27,24,0.06)" stroke-width="1" rx="1"/>
+          <rect x="122" y="87" width="6" height="22" fill="#C4956A" rx="2"/>
+          <rect x="197" y="87" width="6" height="22" fill="#C4956A" rx="2"/>
+          <rect x="272" y="87" width="6" height="22" fill="#C4956A" rx="2"/>
+          <rect x="163" y="8" width="74" height="170" fill="rgba(28,27,24,0.03)"/>
+          <line x1="168" y1="28" x2="232" y2="28" stroke="#C4956A" stroke-width="1.5"/>
+          <rect x="172" y="28" width="14" height="40" fill="rgba(74,103,65,0.3)" rx="3"/>
+          <rect x="190" y="28" width="14" height="45" fill="rgba(28,27,24,0.2)" rx="3"/>
+          <rect x="208" y="28" width="14" height="38" fill="rgba(196,149,106,0.4)" rx="3"/>
+          <rect x="166" y="90" width="64" height="6" fill="rgba(28,27,24,0.1)"/>
+[09.06.2026 9:00] Hojiakbar: <rect x="170" y="96" width="20" height="20" fill="rgba(28,27,24,0.06)" rx="2"/>
+          <rect x="194" y="96" width="20" height="20" fill="rgba(28,27,24,0.06)" rx="2"/>
+          <ellipse cx="42" cy="80" rx="28" ry="36" fill="#E0D8C8" stroke="rgba(28,27,24,0.2)" stroke-width="1.5"/>
+          <ellipse cx="42" cy="80" rx="20" ry="28" fill="#D4CCC0"/>
+          <rect x="30" y="112" width="24" height="6" fill="#C4956A" rx="2"/>
+          <text x="42" y="145" fill="#8A8680" font-size="8" text-anchor="middle" letter-spacing="1">QOZON</text>
+          <rect x="0" y="50" width="70" height="90" fill="rgba(180,210,220,0.3)" stroke="#C4956A" stroke-width="1.5"/>
+          <rect x="2" y="52" width="66" height="86" fill="rgba(180,210,220,0.15)"/>
+        </svg>
+      </div>
+      <div class="room-body">
+        <div class="room-name">Umumiy Kiyim Xonasi</div>
+        <div class="room-dim">2-rasm — O'tish Xonasi · ~6 m²</div>
+        <div class="tags">
+          <span class="tag">3 eshikli shkaf</span>
+          <span class="tag">Ko'zgu panel</span>
+          <span class="tag">Devorga osilgan qozon</span>
+          <span class="tag">Bronza tutqich</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- YOTOQXONA -->
+    <div class="room">
+      <div class="room-art">
+        <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="260" fill="#F2EFE8"/>
+          <polygon points="0,0 400,0 320,180 80,180" fill="#EDE8DE"/>
+          <polygon points="80,180 320,180 400,260 0,260" fill="#C0B89A"/>
+          <rect x="80" y="0" width="240" height="180" fill="#E8E2D4"/>
+          <rect x="160" y="5" width="80" height="22" fill="rgba(180,220,255,0.4)" stroke="rgba(255,255,255,0.8)" stroke-width="1.5"/>
+          <line x1="200" y1="5" x2="200" y2="27" stroke="rgba(255,255,255,0.8)" stroke-width="1"/>
+          <text x="200" y="38" fill="#8A8680" font-size="7" text-anchor="middle" letter-spacing="1">FORTOCHKA</text>
+          <rect x="90" y="80" width="220" height="140" fill="#8B6914" opacity="0.25" rx="2"/>
+          <rect x="93" y="83" width="214" height="134" fill="#F8F5EE" rx="2"/>
+          <rect x="90" y="65" width="220" height="20" fill="#6B5010" opacity="0.6" rx="2"/>
+          <rect x="102" y="88" width="88" height="55" fill="#EDEAE0" rx="4" stroke="rgba(28,27,24,0.08)" stroke-width="1"/>
+          <rect x="208" y="88" width="88" height="55" fill="#EDEAE0" rx="4" stroke="rgba(28,27,24,0.08)" stroke-width="1"/>
+          <rect x="93" y="145" width="214" height="72" fill="#E0DBCE" rx="2"/>
+          <rect x="48" y="95" width="44" height="30" fill="#A07820" opacity="0.3" rx="2"/>
+          <circle cx="70" cy="88" r="8" fill="rgba(255,220,150,0.3)" stroke="#C4956A" stroke-width="1"/>
+          <line x1="70" y1="80" x2="70" y2="95" stroke="#C4956A" stroke-width="1"/>
+          <rect x="308" y="95" width="44" height="30" fill="#A07820" opacity="0.3" rx="2"/>
+          <circle cx="330" cy="88" r="8" fill="rgba(255,220,150,0.3)" stroke="#C4956A" stroke-width="1"/>
+          <line x1="330" y1="80" x2="330" y2="95" stroke="#C4956A" stroke-width="1"/>
+          <rect x="0" y="80" width="46" height="6" fill="#8B6914" opacity="0.3" rx="1"/>
+          <line x1="15" y1="86" x2="15" y2="100" stroke="#C4956A" stroke-width="1.5"/>
+          <line x1="30" y1="86" x2="30" y2="100" stroke="#C4956A" stroke-width="1.5"/>
+          <rect x="355" y="75" width="45" height="6" fill="#8B6914" opacity="0.3" rx="1"/>
+          <rect x="357" y="55" width="10" height="20" fill="rgba(74,103,65,0.4)" rx="1"/>
+          <rect x="369" y="57" width="8" height="18" fill="rgba(196,149,106,0.5)" rx="1"/>
+          <rect x="379" y="54" width="10" height="21" fill="rgba(28,27,24,0.2)" rx="1"/>
+          <rect x="80" y="190" width="240" height="50" fill="rgba(74,103,65,0.12)" stroke="rgba(74,103,65,0.2)" stroke-width="1" rx="2"/>
+          <circle cx="200" cy="12" r="10" fill="#C4956A" opacity="0.7"/>
+          <line x1="200" y1="0" x2="200" y2="12" stroke="#C4956A" stroke-width="1"/>
+        </svg>
+      </div>
+[09.06.2026 9:00] Hojiakbar: <div class="room-body">
+        <div class="room-name">Yotoqxona</div>
+        <div class="room-dim">3-rasm — 4 × 3 m · 12 m²</div>
+        <div class="tags">
+          <span class="tag">Queen o'rin (past platforma)</span>
+          <span class="tag">Osilgan tungi stollar</span>
+          <span class="tag">Fortochka shamollatish</span>
+          <span class="tag">Devor kanchalari</span>
+          <span class="tag">Oddiy osilgan chiroq</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- KORIDOR -->
+    <div class="room">
+      <div class="room-art">
+        <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="260" fill="#F0EDE6"/>
+          <polygon points="0,0 400,0 280,260 120,260" fill="#EAE5DC"/>
+          <polygon points="120,260 280,260 400,260 0,260" fill="#C8C0A8"/>
+          <rect x="160" y="60" width="80" height="180" fill="rgba(255,240,200,0.15)"/>
+          <polygon points="0,0 160,60 120,260 0,260" fill="#E0DAD0"/>
+          <polygon points="400,0 240,60 280,260 400,260" fill="#E8E4DA"/>
+          <rect x="12" y="100" width="100" height="10" fill="#8B6914" opacity="0.35" rx="2"/>
+          <rect x="18" y="85" width="12" height="16" fill="#C4956A" opacity="0.5" rx="1"/>
+          <ellipse cx="24" cy="82" rx="10" ry="8" fill="rgba(74,103,65,0.4)"/>
+          <rect x="40" y="88" width="20" height="13" fill="rgba(28,27,24,0.15)" rx="1"/>
+          <line x1="310" y1="78" x2="375" y2="88" stroke="rgba(28,27,24,0.15)" stroke-width="1"/>
+          <rect x="310" y="78" width="65" height="8" fill="#8B6914" opacity="0.3" rx="1"/>
+          <line x1="322" y1="86" x2="322" y2="104" stroke="#C4956A" stroke-width="2"/>
+          <line x1="340" y1="87" x2="340" y2="105" stroke="#C4956A" stroke-width="2"/>
+          <line x1="358" y1="88" x2="358" y2="107" stroke="#C4956A" stroke-width="2"/>
+          <rect x="313" y="104" width="18" height="30" fill="rgba(28,27,24,0.2)" rx="3"/>
+          <line x1="0" y1="210" x2="400" y2="220" stroke="rgba(255,255,255,0.4)" stroke-width="6"/>
+          <line x1="0" y1="235" x2="400" y2="245" stroke="rgba(255,255,255,0.4)" stroke-width="6"/>
+          <line x1="150" y1="190" x2="100" y2="260" stroke="rgba(255,255,255,0.3)" stroke-width="4"/>
+          <line x1="250" y1="190" x2="300" y2="260" stroke="rgba(255,255,255,0.3)" stroke-width="4"/>
+          <rect x="165" y="68" width="70" height="170" fill="rgba(255,240,210,0.3)" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+          <rect x="10" y="130" width="8" height="60" fill="rgba(28,27,24,0.15)" rx="1"/>
+          <path d="M18 130 A50 50 0 0 1 68 140" fill="none" stroke="#8A8680" stroke-width="1" stroke-dasharray="3,2"/>
+          <line x1="200" y1="0" x2="200" y2="65" stroke="rgba(255,230,150,0.4)" stroke-width="3"/>
+          <text x="200" y="252" fill="#8A8680" font-size="9" text-anchor="middle" letter-spacing="2">1.5 – 2 m kenglik</text>
+        </svg>
+      </div>
+      <div class="room-body">
+        <div class="room-name">Koridor</div>
+        <div class="room-dim">4-rasm — 1.5–2 m keng · Eski shkaf olib tashlanadi</div>
+        <div class="tags">
+          <span class="tag">Osilgan javon</span>
+          <span class="tag">Devor kanchalari</span>
+          <span class="tag">Chiziqli LED chiroq</span>
+          <span class="tag">Katta format pol plitasi</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ZAL / YASHASH XONASI -->
+    <div class="room" style="grid-column: span 2;">
+      <div class="room-art" style="height:320px;">
+        <svg viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg">
+          <rect width="800" height="320" fill="#F2EFE8"/>
+          <polygon points="0,0 800,0 680,260 120,260" fill="#EDE8E0"/>
+          <polygon points="120,260 680,260 800,320 0,320" fill="#C4BA9A"/>
+          <polygon points="0,0 120,260 0,320" fill="#E0DAD0"/>
+          <polygon points="800,0 680,260 800,320" fill="#E8E2D8"/>
+          <rect x="695" y="20" width="5" height="90" fill="#4A6741" opacity="0.7"/>
+[09.06.2026 9:00] Hojiakbar: <rect x="695" y="130" width="5" height="90" fill="#4A6741" opacity="0.7"/>
+          <polygon points="700,20 700,110 600,200 550,200" fill="rgba(255,240,200,0.07)"/>
+          <rect x="8" y="60" width="90" height="56" fill="#1C1B18" rx="2"/>
+          <rect x="10" y="62" width="86" height="50" fill="#0d1520"/>
+          <rect x="8" y="116" width="90" height="6" fill="#8B6914" opacity="0.5" rx="1"/>
+          <rect x="0" y="55" width="118" height="3" fill="rgba(28,27,24,0.12)"/>
+          <rect x="0" y="124" width="118" height="14" fill="#A07820" opacity="0.25" rx="1"/>
+          <rect x="130" y="168" width="300" height="70" fill="#3A3530" rx="4"/>
+          <rect x="130" y="168" width="300" height="20" fill="#2A2520" rx="3"/>
+          <rect x="138" y="190" width="70" height="42" fill="#4A4540" rx="3"/>
+          <rect x="215" y="190" width="70" height="42" fill="#4A4540" rx="3"/>
+          <rect x="292" y="190" width="70" height="42" fill="#4A4540" rx="3"/>
+          <rect x="369" y="190" width="55" height="42" fill="#4A4540" rx="3"/>
+          <rect x="428" y="178" width="100" height="62" fill="#3A3530" rx="4"/>
+          <rect x="436" y="186" width="84" height="46" fill="#4A4540" rx="3"/>
+          <rect x="200" y="250" width="220" height="55" fill="#8B6914" opacity="0.5" rx="3"/>
+          <rect x="202" y="248" width="216" height="8" fill="rgba(180,220,230,0.3)" stroke="rgba(255,255,255,0.3)" stroke-width="1" rx="2"/>
+          <rect x="270" y="242" width="40" height="8" fill="#C4956A" opacity="0.5" rx="1"/>
+          <circle cx="360" cy="245" r="6" fill="rgba(74,103,65,0.4)"/>
+          <rect x="580" y="170" width="85" height="80" fill="#4A4030" rx="5"/>
+          <rect x="585" y="170" width="75" height="18" fill="#3A3020" rx="4"/>
+          <rect x="587" y="188" width="71" height="52" fill="#5A5040" rx="3"/>
+          <rect x="120" y="160" width="460" height="160" fill="rgba(74,103,65,0.1)" stroke="rgba(74,103,65,0.25)" stroke-width="1.5" rx="3"/>
+          <line x1="535" y1="155" x2="530" y2="230" stroke="#C4956A" stroke-width="2"/>
+          <ellipse cx="527" cy="155" rx="22" ry="10" fill="#8B6914" opacity="0.4"/>
+          <ellipse cx="527" cy="165" rx="30" ry="12" fill="rgba(255,220,150,0.06)"/>
+          <rect x="655" y="220" width="20" height="30" fill="#4A3A28" rx="3"/>
+          <ellipse cx="665" cy="210" rx="28" ry="22" fill="rgba(74,103,65,0.35)"/>
+          <ellipse cx="652" cy="220" rx="16" ry="14" fill="rgba(50,80,30,0.25)"/>
+          <line x1="400" y1="0" x2="400" y2="260" stroke="rgba(255,230,150,0.08)" stroke-width="20"/>
+          <line x1="260" y1="0" x2="258" y2="25" stroke="#C4956A" stroke-width="1"/>
+          <ellipse cx="258" cy="30" rx="14" ry="7" fill="#1C1B18" opacity="0.7"/>
+          <ellipse cx="258" cy="38" rx="25" ry="10" fill="rgba(255,220,150,0.07)"/>
+          <line x1="380" y1="0" x2="378" y2="25" stroke="#C4956A" stroke-width="1"/>
+          <ellipse cx="378" cy="30" rx="14" ry="7" fill="#1C1B18" opacity="0.7"/>
+          <ellipse cx="378" cy="38" rx="25" ry="10" fill="rgba(255,220,150,0.07)"/>
+          <text x="690" y="290" fill="#8A8680" font-size="9" letter-spacing="2" text-anchor="middle">8 × 3 m</text>
+        </svg>
+      </div>
+      <div class="room-body">
+        <div class="room-name">Zal — Yashash va Televizor Xonasi</div>
+        <div class="room-dim">5-rasm — 8 × 3 m · 24 m² · Dam olish + Mehmonlar</div>
+        <div class="tags">
+          <span class="tag">Devorga TV</span>
+          <span class="tag">L-shakl divan</span>
+          <span class="tag">Past kofe stoli</span>
+          <span class="tag">Kreslo</span>
+          <span class="tag">Pol chiroqi</span>
+          <span class="tag">Yashil gilam</span>
+          <span class="tag">O'simlik</span>
+          <span class="tag">Osilgan media javon</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- MATERIALLAR -->
+<div class="band" id="materials">
+  <div class="band-inner">
+    <p class="sec-label">03 — Materiallar</p>
+    <h2 class="sec-title">Byudjet <em>Palitri</em></h2>
+[09.06.2026 9:00] Hojiakbar: <div class="rule"></div>
+    <p class="sec-body">Minimalist degani qimmat emas. Bu materiallar keng tarqalgan, o'rnatish oson va yillar davomida chiroyli ko'rinadi.</p>
+
+    <div class="palette">
+      <div class="swatch" style="background:#F7F4EF"><span style="color:rgba(28,27,24,0.5)">Fil suyagi</span></div>
+      <div class="swatch" style="background:#E0DAD0"><span>Iliq tosh</span></div>
+      <div class="swatch" style="background:#C8C0A8"><span>Зиғир</span></div>
+      <div class="swatch" style="background:#8B6914"><span>Yong'oq</span></div>
+      <div class="swatch" style="background:#4A6741"><span>Donaador</span></div>
+      <div class="swatch" style="background:#C4956A"><span>Bronza</span></div>
+      <div class="swatch" style="background:#3A3530"><span>Ko'mir</span></div>
+      <div class="swatch" style="background:#1C1B18"><span>Qora</span></div>
+    </div>
+
+    <div class="mats">
+      <div class="mat">
+        <div class="mat-swatch">
+          <svg width="100%" height="100%" viewBox="0 0 160 110">
+            <rect width="160" height="110" fill="#C8C0A8"/>
+            <line x1="0" y1="22" x2="160" y2="22" stroke="rgba(255,255,255,0.35)" stroke-width="6"/>
+            <line x1="0" y1="44" x2="160" y2="44" stroke="rgba(255,255,255,0.35)" stroke-width="6"/>
+            <line x1="0" y1="66" x2="160" y2="66" stroke="rgba(255,255,255,0.35)" stroke-width="6"/>
+            <line x1="0" y1="88" x2="160" y2="88" stroke="rgba(255,255,255,0.35)" stroke-width="6"/>
+            <line x1="40" y1="0" x2="20" y2="110" stroke="rgba(255,255,255,0.2)" stroke-width="4"/>
+            <line x1="90" y1="0" x2="70" y2="110" stroke="rgba(255,255,255,0.2)" stroke-width="4"/>
+            <line x1="140" y1="0" x2="120" y2="110" stroke="rgba(255,255,255,0.2)" stroke-width="4"/>
+          </svg>
+        </div>
+        <div class="mat-info"><div class="mat-name">Katta Keramik Plita</div><div class="mat-where">Koridor, hammom, oshxona poli</div></div>
+      </div>
+      <div class="mat">
+        <div class="mat-swatch">
+          <svg width="100%" height="110" viewBox="0 0 160 110">
+            <rect width="160" height="110" fill="#8B6914"/>
+            <line x1="0" y1="10" x2="160" y2="14" stroke="rgba(0,0,0,0.1)" stroke-width="1.5"/>
+            <line x1="0" y1="25" x2="160" y2="28" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+            <line x1="0" y1="40" x2="160" y2="43" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>
+            <line x1="0" y1="56" x2="160" y2="58" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+            <line x1="0" y1="70" x2="160" y2="73" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>
+            <line x1="0" y1="85" x2="160" y2="88" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="mat-info"><div class="mat-name">Laminat / Parket</div><div class="mat-where">Yotoqxona va zal poli</div></div>
+      </div>
+      <div class="mat">
+        <div class="mat-swatch">
+          <svg width="100%" height="110" viewBox="0 0 160 110">
+            <rect width="160" height="110" fill="#F0EDE6"/>
+            <path d="M0 30 Q50 20 100 32 Q140 42 160 30" fill="rgba(200,190,170,0.4)" stroke="rgba(200,190,170,0.5)" stroke-width="8"/>
+            <path d="M0 60 Q40 50 90 62 Q130 72 160 58" fill="rgba(200,190,170,0.35)" stroke="rgba(200,190,170,0.4)" stroke-width="7"/>
+            <path d="M0 88 Q55 78 105 90 Q140 100 160 86" fill="rgba(200,190,170,0.4)" stroke="rgba(200,190,170,0.5)" stroke-width="8"/>
+          </svg>
+        </div>
+        <div class="mat-info"><div class="mat-name">Matt Bo'yoq</div><div class="mat-where">Barcha devorlar — iliq oq</div></div>
+      </div>
+      <div class="mat">
+        <div class="mat-swatch">
+          <svg width="100%" height="110" viewBox="0 0 160 110">
+            <rect width="160" height="110" fill="#FFFFFF"/>
+            <rect x="0" y="0" width="78" height="53" fill="#F8F6F2" stroke="rgba(28,27,24,0.1)" stroke-width="1"/>
+            <rect x="82" y="0" width="78" height="53" fill="#FFFFFF" stroke="rgba(28,27,24,0.1)" stroke-width="1"/>
+[09.06.2026 9:00] Hojiakbar: <rect x="0" y="57" width="78" height="53" fill="#FFFFFF" stroke="rgba(28,27,24,0.1)" stroke-width="1"/>
+            <rect x="82" y="57" width="78" height="53" fill="#F8F6F2" stroke="rgba(28,27,24,0.1)" stroke-width="1"/>
+            <rect x="36" y="22" width="6" height="16" fill="#C4956A" rx="2"/>
+            <rect x="118" y="22" width="6" height="16" fill="#C4956A" rx="2"/>
+            <rect x="36" y="74" width="6" height="16" fill="#C4956A" rx="2"/>
+            <rect x="118" y="74" width="6" height="16" fill="#C4956A" rx="2"/>
+          </svg>
+        </div>
+        <div class="mat-info"><div class="mat-name">Oq Tayyor Shkaflар</div><div class="mat-where">Oshxona + kiyim xonasi</div></div>
+      </div>
+      <div class="mat">
+        <div class="mat-swatch">
+          <svg width="100%" height="110" viewBox="0 0 160 110">
+            <rect width="160" height="110" fill="#C4956A"/>
+            <line x1="0" y1="8" x2="160" y2="8" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/>
+            <line x1="0" y1="20" x2="160" y2="20" stroke="rgba(0,0,0,0.08)" stroke-width="0.5"/>
+            <line x1="0" y1="32" x2="160" y2="32" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+            <line x1="0" y1="44" x2="160" y2="44" stroke="rgba(0,0,0,0.08)" stroke-width="0.5"/>
+            <line x1="0" y1="56" x2="160" y2="56" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+            <line x1="0" y1="68" x2="160" y2="68" stroke="rgba(0,0,0,0.08)" stroke-width="0.5"/>
+          </svg>
+        </div>
+        <div class="mat-info"><div class="mat-name">Bronza Detallар</div><div class="mat-where">Tutqichlar, kanchalar, kranlar</div></div>
+      </div>
+      <div class="mat">
+        <div class="mat-swatch">
+          <svg width="100%" height="110" viewBox="0 0 160 110">
+            <rect width="160" height="110" fill="#4A6741"/>
+            <rect width="160" height="110" fill="rgba(0,0,0,0.2)"/>
+            <rect x="20" y="20" width="120" height="70" fill="rgba(74,103,65,0.5)" stroke="rgba(255,255,255,0.15)" stroke-width="1" rx="2"/>
+            <rect x="30" y="30" width="100" height="50" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1" rx="1"/>
+            <line x1="20" y1="55" x2="140" y2="55" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/>
+            <line x1="80" y1="20" x2="80" y2="90" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/>
+          </svg>
+        </div>
+        <div class="mat-info"><div class="mat-name">Yashil Gilam</div><div class="mat-where">Zal / yashash xonasi</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BYUDJET -->
+<div class="band" id="budget" style="background:#1C1B18;padding-top:0;border-top:1px solid rgba(255,255,255,0.05);">
+  <div class="band-inner" style="padding-top:80px;">
+    <p class="sec-label">04 — Byudjet</p>
+    <h2 class="sec-title">Haqiqiy <em>Xarajatlar</em></h2>
+    <div class="rule"></div>
+    <p class="sec-body">Toshkent bozor narxlariga asoslangan. Tejash uchun iloji boricha o'zingiz qiling.</p>
+
+    <div class="budget-grid">
+      <div>
+        <h3 style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--accent2);margin-bottom:20px;">Qurilish Ishlari</h3>
+        <table class="btable">
+          <tr><td>Eski koridordagi shkafni olib tashlash</td><td>$50 – 100</td></tr>
+          <tr><td>Barcha xonalarni shtukaturka qilish</td><td>$400 – 700</td></tr>
+          <tr><td>Devorlarni bo'yash (barcha xonalar)</td><td>$150 – 250</td></tr>
+          <tr><td>Yangi pol plitalari (koridor+hammom+oshxona)</td><td>$300 – 500</td></tr>
+          <tr><td>Laminat pol (yotoqxona+zal)</td><td>$400 – 700</td></tr>
+          <tr><td>Elektrik ishlari (rozetkalar, LED lentalar)</td><td>$200 – 400</td></tr>
+          <tr><td>Santexnika (hammomni yangilash)</td><td>$300 – 600</td></tr>
+          <tr><td>Fortochka o'rnatish (yotoqxona)</td><td>$80 – 150</td></tr>
+          <tr><td>Kiyim xonasida qozonni ko'chirish</td><td>$100 – 200</td></tr>
+        </table>
+      </div>
+      <div>
+[09.06.2026 9:00] Hojiakbar: <h3 style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--accent2);margin-bottom:20px;">Mebel va Jihozlar</h3>
+        <table class="btable">
+          <tr><td>Queen o'rin + matras</td><td>$300 – 600</td></tr>
+          <tr><td>3 eshikli shkaf (tayyor yig'ma)</td><td>$200 – 400</td></tr>
+          <tr><td>Oshxona shkaflari + ish stoli yuzasi</td><td>$500 – 1,000</td></tr>
+          <tr><td>Ovqat stoli + 4 stul</td><td>$150 – 300</td></tr>
+          <tr><td>L-shakl divan (zal uchun)</td><td>$400 – 800</td></tr>
+          <tr><td>Kofe stoli + kreslo</td><td>$150 – 300</td></tr>
+          <tr><td>TV + devorga mahkamlagich</td><td>$200 – 500</td></tr>
+          <tr><td>Chiroqlar, kanchalar, javonlar, gilam</td><td>$150 – 300</td></tr>
+          <tr><td>Hammom jihozlari</td><td>$200 – 400</td></tr>
+          <tr class="total"><td>JAMI TAXMINIY NARX</td><td>$3,380 – 7,200</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <br><br>
+    <h3 style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--accent2);margin-bottom:24px;">Pul Tejash Maslahatlari</h3>
+    <div class="tips">
+      <div class="tip">
+        <div class="tip-icon">📦</div>
+        <div class="tip-title">Tayyor yig'ma mebel</div>
+        <div class="tip-body">IKEA uslubidagi yoki mahalliy analoglar. O'zingiz yig'ing. Oq shkaflар + bronza tutqich — qimmat ko'rinadi, aslida arzon.</div>
+      </div>
+      <div class="tip">
+        <div class="tip-icon">🎨</div>
+        <div class="tip-title">Eski oboyni olib bo'yang</div>
+        <div class="tip-body">Avval barcha sovet oboylарini olib tashlang — bu juda muhim. Keyin faqat 2 qavat yaxshi matt oq bo'yoq. Katta farq, arzon xarajat.</div>
+      </div>
+      <div class="tip">
+        <div class="tip-icon">💡</div>
+        <div class="tip-title">LED lenta chiroqlari</div>
+        <div class="tip-body">Oshxona shkaflari ostiga yapishtirib qo'yiladigan LED lentalar — ajoyib ta'sir ~$15 ga. Shiftga downlight o'rnatishdan ancha arzon.</div>
+      </div>
+      <div class="tip">
+        <div class="tip-icon">🛏️</div>
+        <div class="tip-title">Past platforma o'rin joy tejaydi</div>
+        <div class="tip-body">4×3m xonada past platforma o'rin (katta bosh qismsiz) xonani balandroq va kattaroq ko'rsatadi. Ostida saqlash joyi ham bo'ladi.</div>
+      </div>
+      <div class="tip">
+        <div class="tip-icon">🌿</div>
+        <div class="tip-title">O'simliklar = arzon bezak</div>
+        <div class="tip-body">Zalning burchaklariga bir nechta pothos yoki tilsimon o'simlik qo'ying — deyarli bepul va har qanday xonani chiroyli ko'rsatadi.</div>
+      </div>
+      <div class="tip">
+        <div class="tip-icon">🪟</div>
+        <div class="tip-title">Parda = issiqlik ham</div>
+        <div class="tip-body">Zalda zig'ir pardalar derazalarda qishda issiqlikni, yozda salqinlikni saqlaydi — va juda toza, minimalist ko'rinadi.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer style="background:#1C1B18;border-top:1px solid rgba(255,255,255,0.04);padding:40px;text-align:center;">
+  <p style="font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--bg);margin-bottom:10px;">Yovuz & Xotin — 44.9 m² Uy</p>
+  <p style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(247,244,239,0.3);">Minimalist Ta'mirlash Konsepti · Toshkent · 2026</p>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'});
+  });
+});
+const links=document.querySelectorAll('.nav-links a');
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting&&e.target.id){
+      links.forEach(l=>l.classList.remove('on'));
+      const l=document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+      if(l)l.classList.add('on');
+    }
+  });
+},{threshold:0.3});
+document.querySelectorAll('[id]').forEach(el=>obs.observe(el));
+const cards=document.querySelectorAll('.room,.mat,.tip');
+[09.06.2026 9:00] Hojiakbar: const fo=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.style.opacity='1';
+      e.target.style.transform='translateY(0)';
+    }
+  });
+},{threshold:0.08});
+cards.forEach(c=>{
+  c.style.opacity='0';
+  c.style.transform='translateY(18px)';
+  c.style.transition='opacity .55s ease, transform .55s ease';
+  fo.observe(c);
+});
+</script>
+</body>
+</html>
